@@ -38,12 +38,6 @@ Other sections of the Fusion Fix Wiki.
 
       - **Steam Deck**: Launch the Steam application while on your desktop, locate `Grand Theft Auto IV: The Complete Edition` in your Steam Library, press the `Left Trigger` on the game to open the context menu, go to `Manage` and then click `Browse Local Files`. The `GTAIV` folder is where `GTAIV.exe` is located.
 
-For Linux/Steam Deck you also need to do the following...
-
-1. Launch the Steam application while on your desktop, locate `Grand Theft Auto IV: The Complete Edition` in your Steam Library, press the `Left Trigger` on the game to open the context menu and press `Right Trigger` on `Properties...`
-2. In `General`, go to `Launch Options` and in the text box enter `WINEDLLOVERRIDES="dinput8=n,b" %command%"`. You can then close the `Properties...` window.
- 
-
 ## Installer Installation (Windows only)
 
 1. Download the latest Fusion Fix installer from the [official GitHub release page](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/releases){target="_blank" rel="noopener"} (found under `Assets`. Web installer will download the mod files when using the installer, offline installer downloads the mod files alongside the installer).

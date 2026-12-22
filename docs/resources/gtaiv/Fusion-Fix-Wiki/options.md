@@ -120,11 +120,16 @@ Higher means the camera will stick to the vehicle more as it turns, lower means 
 
 This options allows you to switch between various different controller icons added by Fusion Fix.
 
-Options include **Xbox 360**, **Xbox One**, **Playstation 3**, **Playstation 4**, **Playstation 5**, **Nintendo Switch 1**, **Steam Deck** and **Steam Controller (Original)**.
+Options include **Xbox 360**, **Xbox One**, **Playstation 3**, **Playstation 4**, **Playstation 5**, **Nintendo Switch 1**, **Steam Deck** and **Steam Controller v1**.
 
 <div class="compare-container swap">
-  <img src="../../../../assets/shared/fusionfix/options/X360.webp" alt="Xbox 360" caption="Xbox 360" pill="Xbox 360">
+  <img src="../../../../assets/shared/fusionfix/options/PS3.webp" alt="PS3" caption="PS3" pill="PS3">
+  <img src="../../../../assets/shared/fusionfix/options/PS4.webp" alt="PS4" caption="PS4" pill="PS4">
   <img src="../../../../assets/shared/fusionfix/options/PS5.webp" alt="PS5" caption="PS5" pill="PS5">
+  <img src="../../../../assets/shared/fusionfix/options/X360.webp" alt="Xbox 360" caption="Xbox 360" pill="Xbox 360">
+  <img src="../../../../assets/shared/fusionfix/options/X1.webp" alt="Xbox One" caption="Xbox One" pill="Xbox One">
+  <img src="../../../../assets/shared/fusionfix/options/SwitchProController.webp" alt="Switch Pro Controller" caption="Switch Pro Controller" pill="Switch Pro Controller">
+  <img src="../../../../assets/shared/fusionfix/options/SteamControllerV1.webp" alt="Steam Controller v1" caption="Steam Controller v1" pill="Steam Controller v1">
   <img src="../../../../assets/shared/fusionfix/options/SteamDeck.webp" alt="Steam Deck" caption="Steam Deck" pill="Steam Deck">
 </div>
 
@@ -243,11 +248,11 @@ Changes the language in-game for text. This was in previous GTA IV versions, but
 
 ### Definition (Improved)
 
-This alters the behaviour of the blur used to hide screen-door transparency artifacts on objects fading and it also changes the shadow filter (unrelated to the [Shadow Filter option](#shadow-filter-new)).
+This alters the behaviour of the blur used to hide screen-door transparency artifacts on objects fading, changes the method many objects use to fade and it also changes the shadow filter (unrelated to the [Shadow Filter option](#shadow-filter-new)).
 
-Settings this to **On** will use the new Fusion Fix implementation which is similar to GTA V, this means the blur effect will only apply to objects which contain these artifacts (sharpest and cleanest image for GTA IV possible out of all the platforms). It will also enable Fusion Fix's higher quality shadow filter.
+Settings this to **On** will use the new Fusion Fix implementation which is similar to GTA V, this means the blur effect will only apply to objects which contain these artifacts (sharpest and cleanest image for GTA IV possible out of all the platforms). It will also make many objects use an alpha test for fading, which has less artifacts when compared to screen door transparency and it'll also enable Fusion Fix's higher quality shadow filter as well.
 
-Setting this to **Off** will apply the blur effect to the entire screen, similar to Xbox 360. It will also enable the lower quality shadow filter used on Xbox 360/early PC versions.
+Setting this to **Off** will apply the blur effect to the entire screen, similar to Xbox 360. It will also make objects use screen door transparency instead of Fusion Fix's alpha test as well as enabling the lower quality shadow filter used on Xbox 360/early PC versions.
 
 This option was in the original game, but it's basically been completely reworked in Fusion Fix. See the dedicated [Fusion Fix Definition](../Fusion-Fix-Wiki/fixes.md/#definition){:target="_blank"} section in the Fixes & Improvements page for more information.
 
@@ -368,7 +373,9 @@ This allows you to switch between the three screen filters used in each episode 
 
 ### Distant Lights (New)
 
-This allows you to switch between the games default distant lights or the [Project 2DFX](https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX){target="_blank" rel="noopener"} lights, which is integrated directly into Fusion Fix.
+This allows you to switch between the games default distant lights or the [Project 2DFX](https://github.fusionfix.io/p2dfx){target="_blank" rel="noopener"} lights, which is integrated directly into Fusion Fix.
+
+You can customise Project 2DFX by changing [it's settings](../Fusion-Fix-Wiki/config.md/#project2dfx){:target="_blank"} in `GTAIV.EFLC.FusionFix.ini`.
 
 <div class="compare-container">
   <img src="../../../../assets/shared/fusionfix/options/DistantLightsDefault.webp" alt="Distant Lights Default" caption="Distant Lights Default">

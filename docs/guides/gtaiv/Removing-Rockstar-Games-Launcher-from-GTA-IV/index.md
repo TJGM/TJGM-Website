@@ -15,7 +15,7 @@ social:
 
 - This disables achievements. Achievements are triggered through Rockstar Games Launcher, without that, you can't unlock achievements. If you want achievements, you just have to keep Rockstar Games Launcher.
 
-- This mod moves the save directory from the `Documents` folder to a dedicated `save` folder in your `GTAIV` folder. If you have saves, you'll have to move them to `Program Files (x86)\Steam\steamapps\common\Grand Theft Auto IV\GTAIV\save\GTA IV`.
+- This mod moves the settings/saves directory from the `Documents` folder to a dedicated `save` folder in your `GTAIV` folder. If you have existing settings/saves, you'll have to move them to `Program Files (x86)\Steam\steamapps\common\Grand Theft Auto IV\GTAIV\save\GTA IV`.
 
 - If you need to report bugs to mod authors, clarfiy that you're using this mod when describing the issue.
 

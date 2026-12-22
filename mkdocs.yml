@@ -5,13 +5,10 @@ site_url: https://tjgm.dev/
 nav:
   - Home: index.md
 
-  - News:
-    - Index: news/index.md
-    - Tags: news/tags.md
-
   - Mods:
     - Improved 2DFX: mods/Improved-2DFX/index.md
     - Improved Hyman Memorial Stadium 2DFX: mods/Improved-Hyman-Memorial-Stadium-2DFX/index.md
+    - Improved Time Cycle: mods/Improved-Time-Cycle/index.md
     - Pyramid 2DFX Fix: mods/Pyramid-2DFX-Fix/index.md
     - No Extra Air Resistance: mods/No-Extra-Air-Resistance/index.md
     - Weapon Coronas: mods/Weapon-Coronas/index.md
@@ -97,31 +94,6 @@ plugins:
       cards_layout_options:
         background_color: "#00000000"
         background_image: docs/assets/hero.webp
-  - blog:
-      blog_dir: news
-      archive_date_format: yyyy
-      archive_url_date_format: yyyy
-      post_url_format: "{slug}"
-      categories_allowed:
-        - Announcements
-        - Mod Releases
-        - Mod Updates
-        - Roundups
-        - News
-
-  - tags:
-      tags_allowed:
-        - GTA VI
-        - GTA V
-        - GTA IV
-        - GTA Vice City Stories
-        - GTA Liberty City Stories
-        - GTA San Andreas
-        - GTA Vice City
-        - GTA III
-        - GTA II
-        - GTA
-
 
 markdown_extensions:
   - admonition
@@ -150,6 +122,10 @@ extra:
     - icon: fontawesome/brands/patreon
       link: https://www.patreon.com/TJGM
       name: Patreon
+
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/AsRsXzqT6s
+      name: Discord
 
     - icon: fontawesome/brands/instagram
       link: https://www.instagram.com/_tjgm_

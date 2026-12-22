@@ -39,17 +39,23 @@ This modpack contains six essential mods that give you the best GTA IV experienc
 
 Before you download and install the modpack, PLEASE make sure you read everything on this page, it's not that long and you'll save yourself some time later on if you run into issues.
 
+If you'd prefer to learn about this pack and how to install it in video form, you can do that as well.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mxOyRadPzmI?si=gmOa3MAhItXFzwVt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+If you're looking for something a bit more complex, consider checking out [Gillian's GTA IV Modding Guide](https://gillian-guide.github.io/){target="_blank" rel="noopener"}, which contains a similar drag and drop archive with extra additions and a lot of helpful information regarding GTA IV modding.
+
 ## What this modpack contains
 
 Down below you'll find each mod in the modpack, the mod versions in the current pack and a quick description of what each mod does.
 
-- [Console Visuals (v2.1.1)](https://github.com/Tomasak/Console-Visuals/releases/tag/pre-release){target="_blank" rel="noopener"} - Brings console assets to PC, as they're typically higher quality. Modpack includes all components of Console Visuals except for `Console.HUD` which only makes the helpboxes smaller and `Console.Peds`, which is handled by Various Fixes instead as that combines the best of both the console and PC peds.
-- [Fusion Fix (v5.1.1)](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/releases/tag/v5.0.0){target="_blank" rel="noopener"} - Adds many new faithful graphical effects, a TON of quality-of-life features which brings the game up to a more modern standard, fixes hundreds of bugs including high-FPS bugs, adds many new options and overall just massively improves the experience.
+- [Console Visuals (v2.1.1)](https://github.com/Tomasak/Console-Visuals/releases/){target="_blank" rel="noopener"} - Brings console assets to PC, as they're typically higher quality. Modpack includes all components of Console Visuals except for `Console.HUD` which only makes the helpboxes smaller and `Console.Peds`, which is handled by Various Fixes instead as that combines the best of both the console and PC peds.
+- [Fusion Fix (v5.1.2)](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/releases/){target="_blank" rel="noopener"} - Adds many new faithful graphical effects, a TON of quality-of-life features which brings the game up to a more modern standard, fixes hundreds of bugs including high-FPS bugs, adds many new options and overall just massively improves the experience.
 - [Higher Resolution Miscellaneous Pack (v3.1)](https://www.nexusmods.com/gta4/mods/357){target="_blank" rel="noopener"} - Faithfully sources or recreates high definition textures for several areas on the map, including ground rubbish, props, interiors, minigame textures and more.
 - [Higher Resolution Vehicle Pack (v2.4)](https://www.nexusmods.com/gta4/mods/282){target="_blank" rel="noopener"} - Faithfully sources, recreates and improves all vehicle textures across the game, including interiors, tyres, vinyls, dirt textures, etc... This mod also includes unique license plates for every individual vehicle, as well as special plates for police vehicles, taxis and motorbikes.
 - [Higher Resolution Radio Logos (v1.1b)](https://www.nexusmods.com/gta4/mods/311){target="_blank" rel="noopener"} - Recreates the original low quality radio logos into much higher quality.
-- [Radio Restoration (23-05-2025)](https://github.com/Tomasak/GTA-Downgraders/releases/tag/iv-latest){target="_blank" rel="noopener"} - Restores cut music. Modpack only includes basic configuration.
-- [Various Fixes (v2.3)](https://github.com/valentyn-l/GTAIV.EFLC.Various.Fixes/releases/tag/verified_2.2){target="_blank" rel="noopener"} - Fixes a huge number of texture issues, prop placement mistakes and other problems and inconsistencies throughout GTA IV's map.
+- [Radio Restoration (23-05-2025)](https://github.com/Tomasak/GTA-Downgraders/releases/){target="_blank" rel="noopener"} - Restores cut music. Modpack only includes basic configuration.
+- [Various Fixes (v2.4)](https://github.com/valentyn-l/GTAIV.EFLC.Various.Fixes/releases/){target="_blank" rel="noopener"} - Fixes a huge number of texture issues, prop placement mistakes and other problems and inconsistencies throughout GTA IV's map.
 
 ## Changelog
 
@@ -67,7 +73,7 @@ Once you've installed the modpack, make sure you read the [important notes](#imp
 
 1. Download TJGM's Drag n' Drop Archive for GTA IV from your preferred source.
 
-    - GTA IV: [Mediafire](https://www.mediafire.com/file/m2ap7lcatk5qyzg/IV.TJGMsDragnDropArchive_v1.0.0.zip/file){target="_blank" rel="noopener"} or [Mega](https://mega.nz/file/d7p3lLjY#ce2UXVeFWTOsmjHpdhDirvcY9PLg_yhk3y1_pT24FwI){target="_blank" rel="noopener"}.
+    - GTA IV: [Mediafire](https://www.mediafire.com/folder/mmxjj1y9hf2kf/IV.TJGMsDragnDropArchive){target="_blank" rel="noopener"} or [Mega](https://mega.nz/folder/Mu4jhQia#h1uReUUe1JVtdNtjGZoEqw){target="_blank" rel="noopener"}.
 
 2. Open the archive you just downloaded and then drag everything from the archive into your game folder where `GTAIV.exe` is located.
 

@@ -47,18 +47,18 @@ If you just want to skip the highlights and go straight to installing the mod, y
 
 #### Rain
 
-Rain on PC was made almost invisible, rain streaks became shorter at higher frame rates and rain droplets on screen became pitch black and lost their refraction effect from console.
+Rain on PC was made almost invisible compared to console, rain streaks became shorter at higher frame rates and rain droplets on screen became pitch black and lost their refraction effect from console.
 
 Fusion Fix makes rain much more visible, fixes rain streaks so they stay the same size regardless of frame rate and it makes rain droplets coloured again, as well as restoring the refraction effect.
 
 <div class="compare-container">
-  <img src="../../../../assets/shared/fusionfix/fixes/RainBefore1.webp" alt="Vanilla" caption="Vanilla">
-  <img src="../../../../assets/shared/fusionfix/fixes/RainAfter1.webp" alt="Fusion Fix" caption="Fusion Fix">
+  <video src="../../../../assets/shared/fusionfix/fixes/RainBefore1.mp4" caption="Vanilla" loop></video>
+  <video src="../../../../assets/shared/fusionfix/fixes/RainAfter1.mp4" caption="Fusion Fix" loop></video>
 </div>
 
 <div class="compare-container">
-  <img src="../../../../assets/shared/fusionfix/fixes/RainBefore2.webp" alt="Vanilla" caption="Vanilla">
-  <img src="../../../../assets/shared/fusionfix/fixes/RainAfter2.webp" alt="Fusion Fix" caption="Fusion Fix">
+  <video src="../../../../assets/shared/fusionfix/fixes/RainBefore2.mp4" caption="Vanilla" loop></video>
+  <video src="../../../../assets/shared/fusionfix/fixes/RainAfter2.mp4" caption="Fusion Fix" loop></video>
 </div>
 
 <div class="compare-container">

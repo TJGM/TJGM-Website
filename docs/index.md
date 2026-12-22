@@ -34,7 +34,7 @@ hide_comments: "true"
     <h1>Welcome to the TJGM website!</h1>
 
     <!-- Subheading -->
-    <p class="hero-subtitle">The best place for technical GTA guides, news, videos and more.</p>
+    <p class="hero-subtitle">The best place for technical GTA guides, videos and more.</p>
 
     <div class="stream-wrapper">
 
@@ -49,10 +49,6 @@ hide_comments: "true"
 
       <!-- Buttons -->
       <div class="hero-buttons-vertical">
-
-        <a href="#news" class="md-button hero-btn hero-btn-dark">
-          📰 News
-        </a>
 
         <a href="#latest-videos" class="md-button hero-btn hero-btn-dark">
           🎥 Videos
@@ -82,67 +78,6 @@ hide_comments: "true"
 <div class="hero-spacer"></div>
 
 <!-- =========================
-     NEWS SECTION
-     ========================= -->
-
-<div class="section-header" id="news">
-  <h2>News</h2>
-</div>
-
-<div class="card-gallery news-gallery">
-
-  <!-- News Post 1 -->
-  <div class="card">
-    <a href="news/a-new-modding-site-for-gta-games-is-now-live/" target="_blank"> <!-- Link to post goes here, quickest way is to copy and paste from URL on local site -->
-      <div class="image-wrapper">
-        <img src="news/1-TJGM-Website-is-Now-Live/thumbnail.webp" alt="TJGM Website is Now Live!"> <!-- Thumbnail for post goes here. Copy relative path for file -->
-      </div>
-      <div class="title">A New Modding Site For GTA Games Is Now Live!</div> <!-- Title of post goes here -->
-    </a>
-    <div class="meta">
-      <span class="date">October 7, 2026</span> <!-- Date of post goes here -->
-    </div>
-  </div>
-
-  <!-- News Post 2 -->
-  <div class="card">
-    <a href="news/new-silentpatch-builds-released-for-gta-iii-vice-city-and-san-andreas/" target="_blank"> <!-- Link to post goes here, quickest way is to copy and paste from URL on local site -->
-      <div class="image-wrapper">
-        <img src="news/2-SilentPatch-Has-Been-Updated-for-The-GTA-Trilogy/thumbnail.webp" alt="New SilentPatch Builds Released for GTA III, Vice City and San Andreas"> <!-- Thumbnail for post goes here. Copy relative path for file -->
-      </div>
-      <div class="title">New SilentPatch Builds Released for GTA III, Vice City and San Andreas</div> <!-- Title of post goes here -->
-    </a>
-    <div class="meta">
-      <span class="date">July 31, 2026</span> <!-- Date of post goes here -->
-    </div>
-  </div>
-
-  <!-- News Post 3 -->
-  <div class="card">
-    <a href="news/fusion-fix-5-for-gta-iv-is-now-available/" target="_blank"> <!-- Link to post goes here, quickest way is to copy and paste from URL on local site -->
-      <div class="image-wrapper">
-        <img src="news/3-Fusion-Fix-for-GTA-IV-Updated-to-v5/thumbnail.webp" alt="Fusion Fix 5 For GTA IV Is Now Available"> <!-- Thumbnail for post goes here. Copy relative path for file -->
-      </div>
-      <div class="title">Fusion Fix 5 For GTA IV Is Now Available</div> <!-- Title of post goes here -->
-    </a>
-    <div class="meta">
-      <span class="date">May 2, 2026</span> <!-- Date of post goes here -->
-    </div>
-  </div>
-
-  <!-- View More -->
-  <div class="card">
-    <a href="news/" target="_blank"> <!-- Link to news index -->
-      <div class="image-wrapper">
-        <img src="assets/more.webp" alt="View more..."> <!-- Thumbnail for post goes here. Copy relative path for file -->
-      </div>
-      <div class="title">View more...</div> <!-- Title of post goes here -->
-    </a>
-  </div>
-
-</div>
-
-<!-- =========================
      LATEST VIDEOS SECTION
      ========================= -->
 
@@ -153,29 +88,29 @@ hide_comments: "true"
 <div class="card-gallery video-gallery">
 
   <div class="card">
-    <a href="https://www.youtube.com/watch?v=pYV--ytTWZk" target="_blank" rel="noopener"> <!-- Link to video goes here -->
+    <a href="https://youtu.be/fsvKx3om7Qc" target="_blank" rel="noopener"> <!-- Link to video goes here -->
       <div class="image-wrapper">
-        <img src="assets/videos/Thumbnail1.webp" alt="Modders Are Still Fixing San Andreas in 2026"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
+        <img src="assets/videos/Thumbnail1.webp" alt="Evolution of NPCs in GTA"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
       </div>
-      <div class="title">GTA IV's Weird PC Assets</div> <!-- Title of video goes here, make sure to update alt above -->
+      <div class="title">Evolution of NPCs in GTA</div> <!-- Title of video goes here, make sure to update alt above -->
     </a>
   </div>
 
   <div class="card">
-    <a href="https://www.youtube.com/watch?v=-QKUGB8NjKA" target="_blank" rel="noopener"> <!-- Link to video goes here -->
+    <a href="https://youtu.be/m4X724PUPNs" target="_blank" rel="noopener"> <!-- Link to video goes here -->
       <div class="image-wrapper">
-        <img src="assets/videos/Thumbnail2.webp" alt="GTA IV Now Supports DLSS"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
+        <img src="assets/videos/Thumbnail2.webp" alt="Why GTA IV's PC Port Is Blurrier Than Consoles"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
       </div>
-      <div class="title">GTA IV Now Supports DLSS</div> <!-- Title of video goes here, make sure to update alt above -->
+      <div class="title">Why GTA IV's PC Port Is Blurrier Than Consoles</div> <!-- Title of video goes here, make sure to update alt above -->
     </a>
   </div>
 
   <div class="card">
-    <a href="https://www.youtube.com/watch?v=C3ibU5WY7RM" target="_blank" rel="noopener"> <!-- Link to video goes here -->
+    <a href="https://www.youtube.com/watch?v=mxOyRadPzmI" target="_blank" rel="noopener"> <!-- Link to video goes here -->
       <div class="image-wrapper">
-        <img src="assets/videos/Thumbnail3.webp" alt="Modders Are Still Fixing San Andreas in 2026"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
+        <img src="assets/videos/Thumbnail3.webp" alt="Fixing GTA IV In 4 Minutes"> <!-- Thumbnails should always be here, files should be replaced/renamed to update. Don't forget alt text -->
       </div>
-      <div class="title">Modders Are Still Fixing San Andreas in 2026</div> <!-- Title of video goes here, make sure to update alt above -->
+      <div class="title">Fixing GTA IV In 4 Minutes</div> <!-- Title of video goes here, make sure to update alt above -->
     </a>
   </div>
 
@@ -194,7 +129,7 @@ hide_comments: "true"
      MODS SECTION
 
      Available game tags (colours can be changed in home.css)
-    <div class="game game-patreon">Patreon</div>
+    <div class="game game-patreon">Early Access</div>
     <div class="game game-iii">III</div>
     <div class="game game-vc">VC</div>
     <div class="game game-sa">SA</div>
@@ -238,6 +173,20 @@ hide_comments: "true"
     </a>
     <div class="game-badges"> <!-- Game badges go below here. See section comment for options -->
       <div class="game game-vc">VC</div>
+    </div>
+  </div>
+
+  <!-- Improved Time Cycle -->
+  <div class="card">
+    <a href="mods/Improved-Time-Cycle" target="_blank"> <!-- Link to mod folder goes here -->
+      <div class="image-wrapper">
+        <img src="assets/modcards/improvedtimecyclecard.png" alt="Improved Time Cycle"> <!-- Mod thumbnail goes here -->
+      </div>
+      <div class="title">Improved Time Cycle</div> <!-- Mod title goes here -->
+    </a>
+    <div class="game-badges"> <!-- Game badges go below here. See section comment for options -->
+      <div class="game game-patreon">Early Access</div>
+      <div class="game game-iv">IV</div>
     </div>
   </div>
 
