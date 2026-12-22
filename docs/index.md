@@ -180,7 +180,7 @@ hide_comments: "true"
   <div class="card">
     <a href="mods/Improved-Time-Cycle" target="_blank"> <!-- Link to mod folder goes here -->
       <div class="image-wrapper">
-        <img src="assets/modcards/improvedtimecyclecard.png" alt="Improved Time Cycle"> <!-- Mod thumbnail goes here -->
+        <img src="assets/modcards/improvedtimecyclecard.webp" alt="Improved Time Cycle"> <!-- Mod thumbnail goes here -->
       </div>
       <div class="title">Improved Time Cycle</div> <!-- Mod title goes here -->
     </a>

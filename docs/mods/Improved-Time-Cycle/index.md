@@ -7,7 +7,7 @@ icon:
 social:
   cards_layout_options:
     background_color: null
-    background_image: docs/assets/modcards/improvedtimecyclecard.png
+    background_image: docs/assets/modcards/improvedtimecyclecard.webp
 ---
 
 ## What is it?
@@ -44,28 +44,28 @@ This mod is currently only avaiable to [TJGM Patreon](https://www.patreon.com/TJ
 ## Screenshots
 
 <div class="compare-container">
-  <img src="assets/before1.png" alt="Before" caption="Before">
-  <img src="assets/after1.png" alt="After" caption="After">
+  <img src="assets/before1.webp" alt="Before" caption="Before">
+  <img src="assets/after1.webp" alt="After" caption="After">
 </div>
 
 <div class="compare-container">
-  <img src="assets/before2.png" alt="Before" caption="Before">
-  <img src="assets/after2.png" alt="After" caption="After">
+  <img src="assets/before2.webp" alt="Before" caption="Before">
+  <img src="assets/after2.webp" alt="After" caption="After">
 </div>
 
 <div class="compare-container">
-  <img src="assets/before3.png" alt="Before" caption="Before">
-  <img src="assets/after3.png" alt="After" caption="After">
+  <img src="assets/before3.webp" alt="Before" caption="Before">
+  <img src="assets/after3.webp" alt="After" caption="After">
 </div>
 
 <div class="compare-container">
-  <img src="assets/before4.png" alt="Before" caption="Before (TBoGT Bloom and DoF)">
-  <img src="assets/after4.png" alt="After" caption="After (TBoGT Bloom and DoF)">
+  <img src="assets/before4.webp" alt="Before" caption="Before (TBoGT Bloom and DoF)">
+  <img src="assets/after4.webp" alt="After" caption="After (TBoGT Bloom and DoF)">
 </div>
 
 <div class="compare-container">
-  <img src="assets/before5.png" alt="Before" caption="Before (Optional File)">
-  <img src="assets/after5.png" alt="After" caption="After (Optional File)">
+  <img src="assets/before5.webp" alt="Before" caption="Before (Optional File)">
+  <img src="assets/after5.webp" alt="After" caption="After (Optional File)">
 </div>
 
 ## Credits
